@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Om Hospital & Prasutigruh</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+body{background:#f7fbff;color:#333;overflow-x:hidden}
+
+header{
+position:fixed;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+z-index:1000;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#0096c7;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{color:#0096c7}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,150,199,0.75),rgba(72,202,228,0.75)),url('https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg');
+background-size:cover;
+background-position:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+animation:fadeDown 1s;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+animation:fadeUp 1s;
+}
+
+.btn{
+background:white;
+color:#0096c7;
+padding:14px 35px;
+border-radius:40px;
+font-weight:600;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+section{padding:100px 10%}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-bottom:60px;
+color:#0096c7;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:.4s;
+}
+
+.card i{
+font-size:40px;
+color:#0096c7;
+margin-bottom:15px;
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+.doctor{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+align-items:center;
+gap:60px;
+}
+
+.doctor img{
+width:280px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.doctor-info{max-width:450px}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.stat{
+background:#0096c7;
+color:white;
+padding:40px;
+border-radius:15px;
+}
+
+.stat h2{font-size:40px}
+
+.contact{
+background:linear-gradient(135deg,#0096c7,#48cae4);
+color:white;
+border-radius:20px;
+text-align:center;
+}
+
+.contact p{margin:10px 0}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:60px;
+}
+
+@keyframes fadeDown{
+from{opacity:0;transform:translateY(-40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Om Hospital</div>
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#doctor">Doctor</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Om Hospital & Prasutigruh</h1>
+<p>Trusted Maternity & Women's Healthcare in Surat</p>
+<a href="#contact" class="btn">Book Appointment</a>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="services fade">
+
+<div class="card">
+<i class="fa-solid fa-baby"></i>
+<h3>Normal Delivery</h3>
+<p>Safe and natural childbirth with expert care.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-hospital"></i>
+<h3>C-Section Delivery</h3>
+<p>Advanced surgical facilities for safe delivery.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-stethoscope"></i>
+<h3>Pregnancy Care</h3>
+<p>Complete care from early pregnancy to delivery.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-heart-pulse"></i>
+<h3>PCOD Treatment</h3>
+<p>Hormonal and reproductive health treatment.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-seedling"></i>
+<h3>Infertility Care</h3>
+<p>Helping couples achieve successful pregnancy.</p>
+</div>
+
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">Hospital Gallery</h2>
+
+<div class="gallery fade">
+<img src="https://images.pexels.com/photos/236380/pexels-photo-236380.jpeg" alt="hospital room">
+<img src="https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg" alt="hospital building">
+<img src="https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg" alt="doctor">
+<img src="https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg" alt="hospital">
+</div>
+
+</section>
+
+<section class="stats fade">
+
+<div class="stat">
+<h2>5000+</h2>
+<p>Deliveries</p>
+</div>
+
+<div class="stat">
+<h2>10+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>10000+</h2>
+<p>Happy Patients</p>
+</div>
+
+</section>
+
+<section id="doctor">
+<h2 class="section-title">Our Doctor</h2>
+
+<div class="doctor fade">
+<img src="https://images.pexels.com/photos/5452201/pexels-photo-5452201.jpeg" alt="doctor">
+
+<div class="doctor-info">
+<h3>Dr. Dharmesh Dhaduk</h3>
+<p>Gynecologist & Obstetrician</p>
+<p>Expert in maternity care, high-risk pregnancy and women's health treatment with years of trusted experience.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact fade">
+<h2 class="section-title">Contact Us</h2>
+
+<p><b>Om Hospital & Prasutigruh</b></p>
+<p>302-303 Jivandeep Complex</p>
+<p>Hirabaug Circle, Varachha Road</p>
+<p>Surat, Gujarat 395006</p>
+
+<br>
+
+<p><b>Phone:</b> 97125 66660</p>
+
+</section>
+
+<footer>
+<p>© 2026 Om Hospital & Prasutigruh | All Rights Reserved</p>
+</footer>
+
+<script>
+
+const faders=document.querySelectorAll('.fade');
+
+function reveal(){
+const trigger=window.innerHeight*0.85;
+
+faders.forEach(el=>{
+const top=el.getBoundingClientRect().top;
+
+if(top<trigger){
+el.classList.add('show');
+}
+
+});
+}
+
+window.addEventListener('scroll',reveal);
+reveal();
+
+</script>
+
+</body>
+</html>
